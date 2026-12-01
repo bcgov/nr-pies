@@ -32,19 +32,19 @@
     "clsx": "2.1.1",
     "docusaurus-json-schema-plugin": "1.15.1",
     "docusaurus-lunr-search": "3.6.0",
-    "mermaid": "12.3.0",
+    "mermaid": "12.4.0",
     "prism-react-renderer": "2.4.1",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@commitlint/cli": "21.2.4",
-    "@commitlint/config-conventional": "21.2.4",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
     "@docusaurus/module-type-aliases": "3.10.2",
     "@docusaurus/plugin-rsdoctor": "3.10.2",
     "@docusaurus/tsconfig": "3.10.2",
     "@docusaurus/types": "3.10.2",
-    "lefthook": "2.2.2",
+    "lefthook": "2.2.4",
     "prettier": "3.10.1",
     "typescript": "7.0.2"
   },
